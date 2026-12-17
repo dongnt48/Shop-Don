@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DON® — Phòng trưng bày</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Cormorant+Garamond:wght@500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/store.css" />
+  </head>
+  <body>
+    <main>
+      <div class="wall"></div>
+      <header>
+        <button id="brand" aria-label="DON trang chủ">DON<sup>®</sup></button>
+        <nav aria-label="Danh mục">
+          <select id="category" aria-label="Chọn danh mục"></select>
+        </nav>
+        <button id="mix">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M9.4 7a2.6 2.6 0 1 1 4.4 1.9L12 10.5V12L2.4 18a1 1 0 0 0 .6 1.8h18a1 1 0 0 0 .6-1.8L12 12"
+            /></svg
+          >Phối đồ
+        </button>
+        <button id="collection">← Bộ sưu tập</button>
+        <h1 id="mode-title">Phối đồ</h1>
+        <button id="saved" aria-label="Bộ đã lưu">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21 3 12C-2 5 6 0 12 6 18 0 26 5 21 12Z" /></svg
+          ><span>Đã lưu</span>
+        </button>
+        <button id="search" aria-label="Tìm kiếm">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10" cy="10" r="7.5" />
+            <path d="m16 16 6 6" />
+          </svg>
+        </button>
+        <button id="bag" aria-label="Giỏ hàng">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7H20L22 22H2ZM8 10V6a4 4 0 0 1 8 0v4" /></svg
+          ><span>0</span>
+        </button>
+      </header>
+      <div id="scene">
+        <div class="word" aria-hidden="true">DON</div>
+        <section aria-label="Giá treo sản phẩm" id="rail"></section>
+      </div>
+      <footer>
+        <div class="browse">
+          <span id="count"></span><span id="label"></span>
+        </div>
+        <div class="summary">
+          <div id="caption" aria-live="polite"></div>
+          <button id="shop">Xem chi tiết ↗</button>
+        </div>
+      </footer>
+      <section id="studio" aria-label="Phối đồ" hidden>
+        <div class="stage">
+          <div class="monogram" aria-hidden="true">DON</div>
+          <div id="model" role="img">
+            <canvas class="upper"></canvas><canvas class="lower"></canvas>
+          </div>
+        </div>
+        <div class="pair"></div>
+        <div class="pair"></div>
+        <div class="checkout">
+          <button id="heart"></button>
+          <span>Tổng <strong id="total"></strong></span>
+          <button id="addPair" aria-live="polite">Thêm cả bộ vào giỏ ↗</button>
+        </div>
+      </section>
+    </main>
+    <div id="store" hidden></div>
+    <dialog>
+      <button id="close">Đóng ×</button>
+      <div id="content"></div>
+    </dialog>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

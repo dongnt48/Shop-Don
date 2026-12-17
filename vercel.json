@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/phoi-do", "destination": "/index.html" },
+    { "source": "/gio-hang", "destination": "/index.html" },
+    { "source": "/thanh-toan", "destination": "/index.html" },
+    { "source": "/dat-hang-thanh-cong", "destination": "/index.html" }
+  ]
+}

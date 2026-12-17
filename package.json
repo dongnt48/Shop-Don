@@ -1,0 +1,17 @@
+{
+  "name": "shopdon",
+  "version": "1.0.0",
+  "description": "DON Gallery — Showroom thời trang tương tác",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node test.mjs"
+  },
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "playwright": "^1.66.0",
+    "vite": "^6.4.6"
+  }
+}
